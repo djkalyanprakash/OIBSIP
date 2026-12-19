@@ -1,103 +1,40 @@
-# OIBSIP
-Oasis infobyte- datascience internship
-# Oasis Infobyte Internship on Data Science
+# OIBSIP - Oasis Infobyte Data Science Internship
 
-The Oasis Infobyte Data Science Internship provided practical exposure to data analysis and machine learning through real-world projects. It helped improve exploratory data analysis skills, statistical thinking, model building, evaluation techniques, and knowledge of Python's data science libraries.
+Notes from my Oasis Infobyte data science internship tasks. I worked on 4 small projects and learnt basic EDA, model training and evaluation in Python.
 
-## Tasks Completed
+## Task 1: Iris Flower Classification
+- Did EDA on flower measurements
+- Trained classifiers like Logistic Regression and KNN
+- Compared models using accuracy and confusion matrix
+- Tools: Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
-### Task 1: Iris Flower Classification
-**Key Features**
-- Exploratory data analysis on flower measurements
-- Multiple classifier training (e.g., Logistic Regression, KNN)
-- Model evaluation using accuracy, confusion matrix, classification report
-- Best-model selection with justification
+Learnt how classification models are compared properly, not just by one accuracy number.
 
-**Tools Used**
-- Python
-- Scikit-learn
-- Pandas
-- Matplotlib
-- Seaborn
+## Task 2: Unemployment Analysis
+- Analysed unemployment trends by region and time
+- Compared pre-COVID and post-COVID periods
+- Made time series plots and a correlation heatmap
+- Tools: Python, Pandas, Matplotlib, Seaborn, Jupyter
 
-**References**
-- Scikit-learn Documentation
-- Seaborn Pairplot Documentation
+Learnt time series plotting and how to read trends from data.
 
-**Advantages**
-- Strengthened classification modelling fundamentals
-- Improved model comparison and evaluation skills
-- Reinforced core EDA workflow
+## Task 3: Car Price Prediction
+- Cleaned data and made features like car age and brand
+- Encoded categorical columns
+- Trained regression models and compared them
+- Checked feature importance
+- Tools: Python, Pandas, Scikit-learn, Matplotlib, Seaborn
 
-### Task 2: Unemployment Analysis with Python
-**Key Features**
-- Regional and temporal unemployment trend analysis
-- Pre-COVID vs post-COVID comparison
-- Time-series visualization across states/regions
-- Correlation heatmap of unemployment, employment, and labour participation rates
+This task later became my separate car price project. Learnt regression evaluation with MAE and RMSE here.
 
-**Tools Used**
-- Python
-- Pandas
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+## Task 4: Email Spam Detection
+- Cleaned text, removed stopwords, did tokenisation
+- Used TF-IDF features
+- Trained Naive Bayes and one more classifier for comparison
+- Checked precision and recall, because missing spam is worse than one wrong flag
+- Tools: Python, Pandas, Scikit-learn, NLTK, Jupyter
 
-**References**
-- Pandas Documentation
-- Seaborn Documentation
-- Kaggle Dataset Documentation
-
-**Advantages**
-- Learned time-series analysis techniques
-- Improved data visualization skills
-- Enhanced understanding of macroeconomic indicators
-
-### Task 3: Car Price Prediction with Machine Learning
-**Key Features**
-- Data cleaning and feature engineering (car age, brand extraction)
-- Categorical encoding
-- Multiple regression model training and comparison
-- Feature importance analysis
-
-**Tools Used**
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Seaborn
-
-**References**
-- Scikit-learn Documentation
-- Kaggle Dataset Documentation
-
-**Advantages**
-- Improved regression modelling skills
-- Learned model evaluation using MAE, RMSE, R²
-- Enhanced feature engineering techniques
-
-### Task 4: Email Spam Detection with Machine Learning
-**Key Features**
-- Text preprocessing pipeline (lowercasing, stopword removal, tokenisation)
-- TF-IDF feature extraction
-- Multiple classifier training (Naive Bayes + alternative model)
-- Precision/recall-focused evaluation for spam classification
-
-**Tools Used**
-- Python
-- Pandas
-- Scikit-learn
-- NLTK
-- Jupyter Notebook
-
-**References**
-- Scikit-learn Documentation
-- NLTK Documentation
-
-**Advantages**
-- Learned NLP preprocessing techniques
-- Understood why recall matters more than accuracy in spam detection
-- Improved text classification skills
+Learnt basic NLP preprocessing from this one.
 
 ## Conclusion
-This internship strengthened my data science skills through hands-on projects involving exploratory data analysis, regression modelling, NLP-based classification, and model evaluation across multiple problem types.
+Overall the internship helped me practice EDA, regression, classification and basic NLP on real datasets instead of only theory.
